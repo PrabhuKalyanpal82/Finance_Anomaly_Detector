@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+prophet
+sqlalchemy
+mysql-connector-python
+streamlit
+plotly
+openpyxl
+python-dotenv
